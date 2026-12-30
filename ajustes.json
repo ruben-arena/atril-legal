@@ -1,0 +1,22 @@
+{
+  "edicion": 1,
+  "voz": {
+    "caracteresHastaElMovimiento": 0,
+    "palabrasSeguidas": 5,
+    "caracteresMinimos": 15,
+    "segundosEnSubir": 0.9,
+    "pausaTrasSubir": 0,
+    "cadaCuantoSeProcesa": 0,
+    "esperaTrasLaMano": 0,
+    "resaltar": true,
+    "resaltadoQuieto": 0.5,
+    "resaltadoAlIrse": 0.4
+  },
+  "planGratis": {
+    "etapas": [
+      { "desdeMes": 0, "minutos": 40, "documentos": 5 },
+      { "desdeMes": 12, "minutos": 15, "documentos": 5 }
+    ],
+    "diasDeAviso": 30
+  }
+}
